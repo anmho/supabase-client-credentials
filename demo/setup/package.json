@@ -6,16 +6,16 @@
     "functions": "supabase functions serve --no-verify-jwt --env-file .env.functions"
   },
   "dependencies": {
-    "@hono/zod-validator": "^0.3.0",
-    "@supabase/supabase-js": "^2.39.0",
-    "hono": "^4.0.0",
-    "jose": "^5.2.0",
-    "zod": "^3.22.4"
+    "@hono/zod-validator": "^0.7.6",
+    "@supabase/supabase-js": "^2.120.0",
+    "hono": "^4.13.24",
+    "jose": "^5.10.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/bun": "latest"
   },
   "peerDependencies": {
-    "typescript": "^5"
+    "typescript": "^5.9.3"
   }
 }
