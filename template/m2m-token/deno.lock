@@ -1,14 +1,14 @@
 {
   "version": "5",
   "specifiers": {
-    "npm:@hono/zod-validator@0.3": "0.3.0_hono@4.10.6_zod@3.25.76",
+    "npm:@hono/zod-validator@0.7.6": "0.7.6_hono@4.13.24_zod@4.6.7",
     "npm:bcryptjs@^2.4.3": "2.4.3",
-    "npm:hono@4": "4.10.6",
-    "npm:zod@^3.22.4": "3.25.76"
+    "npm:hono@4": "4.13.24",
+    "npm:zod@^4.6.7": "4.6.7"
   },
   "npm": {
-    "@hono/zod-validator@0.3.0_hono@4.10.6_zod@3.25.76": {
-      "integrity": "sha512-7XcTk3yYyk6ldrO/VuqsroE7stvDZxHJQcpATRAyha8rUxJNBPV3+6waDrARfgEqxOVlzIadm3/6sE/dPseXgQ==",
+    "@hono/zod-validator@0.7.6_hono@4.13.24_zod@4.6.7": {
+      "integrity": "sha512-Io1B6d011Gj1KknV4rXYz4le5+5EubcWEU/speUjuw9XMMIaP3n78yXLhjd2A3PXaXaUwEAluOiAyLqhBEJgsw==",
       "dependencies": [
         "hono",
         "zod"
@@ -17,11 +17,11 @@
     "bcryptjs@2.4.3": {
       "integrity": "sha512-V/Hy/X9Vt7f3BbPJEi8BdVFMByHi+jNXrYkW3huaybV/kQ0KJg0Y6PkEMbn+zeT+i+SiKZ/HMqJGIIt4LZDqNQ=="
     },
-    "hono@4.10.6": {
-      "integrity": "sha512-BIdolzGpDO9MQ4nu3AUuDwHZZ+KViNm+EZ75Ae55eMXMqLVhDFqEMXxtUe9Qh8hjL+pIna/frs2j6Y2yD5Ua/g=="
+    "hono@4.13.24": {
+      "integrity": "sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg=="
     },
-    "zod@3.25.76": {
-      "integrity": "sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ=="
+    "zod@4.6.7": {
+      "integrity": "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg=="
     }
   },
   "redirects": {
@@ -116,10 +116,10 @@
   },
   "workspace": {
     "dependencies": [
-      "npm:@hono/zod-validator@0.3",
+      "npm:@hono/zod-validator@0.7.6",
       "npm:bcryptjs@^2.4.3",
       "npm:hono@4",
-      "npm:zod@^3.22.4"
+      "npm:zod@^4.6.7"
     ]
   }
 }
