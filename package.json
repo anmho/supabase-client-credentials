@@ -13,17 +13,17 @@
   },
   "dependencies": {
     "@clack/prompts": "^0.7.0",
-    "@hono/zod-validator": "^0.7.4",
-    "@supabase/supabase-js": "^2.39.0",
+    "@hono/zod-validator": "^0.7.6",
+    "@supabase/supabase-js": "^2.120.0",
     "commander": "^11.1.0",
-    "hono": "^4.10.6",
-    "jose": "^5.2.0",
-    "zod": "^3.22.4"
+    "hono": "^4.13.24",
+    "jose": "^5.10.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/bun": "latest"
   },
   "peerDependencies": {
-    "typescript": "^5"
+    "typescript": "^5.9.3"
   }
 }
