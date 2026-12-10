@@ -14,11 +14,11 @@
     "noFallthroughCasesInSwitch": true
   },
   "imports": {
-    "hono": "npm:hono@^4.0.0",
-    "@hono/zod-validator": "npm:@hono/zod-validator@^0.3.0",
+    "hono": "npm:hono@^4.13.24",
+    "@hono/zod-validator": "npm:@hono/zod-validator@^0.7.6",
     "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@2",
     "bcrypt": "npm:bcryptjs@^2.4.3",
     "jose": "https://deno.land/x/jose@v5.2.0/index.ts",
-    "zod": "npm:zod@^3.22.4"
+    "zod": "npm:zod@^4.6.7"
   }
 }
